@@ -19,6 +19,9 @@ A professional login and registration authentication web application built using
 - HTML
 - CSS
 - Vite
+## 🌐 Live Demo
+
+https://login-authentication-70ryza2ws-hm-tejaswini-s-projects.vercel.app
 
 ## 📸 Project Preview
 
